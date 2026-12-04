@@ -1,0 +1,32 @@
+{
+  "slug": "shopeebr-kit-margin-payout-auditor",
+  "name": "ShopeeBR Kit Margin & Payout Auditor",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Brazilian Seller Margin & Payout Intelligence",
+  "pitch_summary": "Automates strict financial reconciliation by calculating exact Shopee Brazil commissions (14% base + 6% Frete Grátis + fixed fee), factoring in Shopee Ads ROAS breakeven, and syncing multi-item kit SKU stock deductions via live Webhooks.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_kit_net_margin",
+    "reconcile_escrow_payout",
+    "sync_kit_inventory_deduction"
+  ],
+  "sample_payload": {
+    "shop_id": 98234120,
+    "order_sn": "2403128J9K2LMX",
+    "kit_sku_id": "KIT-SHAMPOO-TRIO-01",
+    "gross_item_price_brl": 129.9,
+    "frete_gratis_opt_in": true,
+    "shopee_ads_spend_brl": 15.5,
+    "component_stock_levels": {
+      "SKU-SHAMPOO-A": 42,
+      "SKU-CONDITIONER-B": 15
+    }
+  },
+  "scopes": [
+    "seller.order",
+    "seller.product",
+    "seller.finance",
+    "seller.marketing"
+  ],
+  "payment_url": "https://buy.stripe.com/aFa7sN8g95u2fcEeMz9MY31"
+}
